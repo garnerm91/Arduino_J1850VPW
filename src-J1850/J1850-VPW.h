@@ -1,12 +1,12 @@
 /*
 Orginal code by https://github.com/redheadedrod/j1850 
-Edited: GarnerM 2025 (Fixed Until Broken)
+Edited: GarnerM 2025
 */
 #ifndef J1850_VPW_RX
-#define J1850_VPW_RX 8
+#define J1850_VPW_RX 10
 #endif
 #ifndef J1850P_TX
-#define J1850P_TX 9
+#define J1850P_TX 11
 #endif
 
 #ifndef J1850

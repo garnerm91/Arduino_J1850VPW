@@ -1,6 +1,6 @@
 /*
 Orginal code by https://github.com/redheadedrod/j1850 
-Edited: GarnerM 2025 (Fixed Until Broken)
+Edited: GarnerM 2025
 */
 
 #include "J1850-VPW.h"
