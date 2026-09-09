@@ -3,6 +3,8 @@ This Arduino J1850VPW Project emulates (bit bangs) J1850 VPW 10.4Kb/s.  41.6 Kb/
 
 [![Rev A video](https://img.youtube.com/vi/p6Xc6BmUCeE/0.jpg)](https://www.youtube.com/watch?v=p6Xc6BmUCeE)
 
+## MC33390-VPW 
+This is a port of the XC689HC58PRO firmware I did for that module that works with both MC33390 module and J1850VPW Transceiver module.
 
 ## Credits
 Inspiration was taken from the Macchina M2 hardware. https://github.com/macchina/m2-hardware?tab=readme-ov-file <br>
